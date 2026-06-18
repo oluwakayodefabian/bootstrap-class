@@ -1,0 +1,101 @@
+.lato-regular {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.lato-bold {
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+body {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.bg-primary-clr {
+    background-color: rgb(23, 23, 156);
+}
+
+.m-1 {
+    margin: 1rem;
+}
+
+.my-1 {
+    margin: 1rem 0;
+}
+
+.border-6 {
+    border-width: 0.25rem !important;
+}
+
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transform: translateX(-150%);
+    /* animation-name: fromLeft;
+    animation-duration: 2s;
+    animation-fill-mode: forwards; */
+    /* animation-iteration-count: 5;
+    animation-direction: alternate; */
+
+    animation: fromLeft 2s ease-in-out forwards;
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: purple;
+    margin-top: 4rem;
+    animation-name: growAndShrink;
+    animation-duration: 500ms;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+
+/* Create animation */
+@keyframes colorChanger {
+    0% {
+        background-color: red;
+        width: 130px;
+    }
+
+    50% {
+        background-color: rgb(30, 201, 44);
+    }
+
+    100% {
+        background-color: blue;
+        width: 300px;
+    }
+}
+
+
+@keyframes growAndShrink {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(0.5);
+    }
+}
+
+@keyframes fromLeft {
+    0% {
+        transform: translateX(-150%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}

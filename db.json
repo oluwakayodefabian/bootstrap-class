@@ -1,0 +1,14 @@
+{
+    "shippings": [
+        {
+            "id": 1,
+            "sender": {
+                "name": "John Ambrose",
+                "email": "john@gmail.com",
+                "phone": "0939303030"
+            },
+            "receiver": {},
+            "tracking_number": "829209290092"
+        }
+    ]
+}
